@@ -1,0 +1,2 @@
+letters:3
+numbers:5
