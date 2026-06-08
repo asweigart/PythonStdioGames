@@ -212,6 +212,8 @@ Completed Programs in This Collection
 
 *Leetspeak* - Translates English messages into l33t5p34]<.
 
+*Liar's pub* - A brief copy of game Liar's pub. <!-- Made by Jack Tendy -->
+
 *Luhn Checksum Algorithm* - The mathematics behind credit card numbers. More info at: https://en.wikipedia.org/wiki/Luhn_algorithm More info at: https://youtu.be/Erp8IAUouus
 
 *Magic Eight Ball* - Ask a question about your future.
@@ -343,6 +345,8 @@ Completed Programs in This Collection
 *Ulam Spiral* - The Ulam spiral is a mysterious mathematics pattern for prime numbers with turtle graphics. More info at https://en.wikipedia.org/wiki/Ulam_spiral
 
 *Water Bucket Puzzle* - A water pouring puzzle. More info: https://en.wikipedia.org/wiki/Water_pouring_puzzle
+
+*Window notificator* - A ~~stupid~~ game to display message in a moving window box inside the terminal
 
 *Wormy* - (Requires Pygame) Lead the green snake around the screen eating red apples.
 
